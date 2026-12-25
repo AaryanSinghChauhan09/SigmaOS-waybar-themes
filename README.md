@@ -1,29 +1,61 @@
-# waybar-themes
+# SigmaOS-waybar-themes
 
-SigmaOS waybar-themes component
+Waybar theme engine — palette tokens rendered to `style.css` and
+`config.jsonc` for the SigmaOS desktop persona.
 
-- **Category:** System Services
+- **Category:** Desktop/UI
 - **Engine:** waybar-themes
 - **Tier:** 2
 - **Language:** Rust
-- **Provides:** component
+- **Provides:** waybar themes, palette renderer, config generator
 
-Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
-multi-repository component ecosystem.
+## What it does
+
+- **3 builtin persona themes** — `sigmaos-dark`, `sigmaos-light`,
+  `sigmaos-hc` (high-contrast accessibility), each a 10-token `Palette`
+  (bg/fg/accent/urgent/warning/overlay + workspace active/inactive
+  pairs).
+- **`render_css`** — real waybar selectors: `window#waybar`,
+  `#workspaces` (+`button.active`/`urgent`), `#clock`, `#battery`
+  (charging/critical/low states), `#network` (disconnected),
+  `#pulseaudio` (muted), `#tray`, `#cpu`, `#memory`, `#custom-media`,
+  `#temperature`, `#backlight`; structural validation (balanced
+  braces, required selectors).
+- **`render_config`** — `config.jsonc` skeleton: hyprland/workspaces
+  (persistent 1–10), clock+uptime, battery states, grouped
+  network/cpu, pulseaudio, custom media/temperature exec modules,
+  tray.
+- **`css_variables`** — `--waybar-*` token map for tooling.
+- Typed `ThemeError` — `UnknownTheme`, `BadColor` (`#rrggbb[aa]`
+  validation), `InvalidCss`.
+
+## CLI
+
+```sh
+sigmaos-waybar-themes list|modules|demo
+sigmaos-waybar-themes css sigmaos-dark > style.css
+sigmaos-waybar-themes config sigmaos-dark > config.jsonc
+sigmaos-waybar-themes render sigmaos-hc
+sigmaos-waybar-themes vars sigmaos-light
+```
+
+## Honest limits
+
+Theme *generation* only — does not install into `~/.config/waybar/`
+or manage the waybar process. No quickshell/gtk themes (see
+`SigmaOS-theme-*` published family for the general engine).
 
 ## Build & Test
 
 ```sh
 cargo build
 cargo test
+cargo clippy --all-targets --all-features -- -D warnings
+cargo fmt --all -- --check
 ```
 
-## Contract
-
-This component declares its interface in `COMPONENT.toml`:
-
-- `provides` — capabilities other components may depend on
-- `depends_on` — component names this component requires
+Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
+multi-repository component ecosystem.
 
 ## License
 

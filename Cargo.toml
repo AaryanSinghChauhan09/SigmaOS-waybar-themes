@@ -1,18 +1,18 @@
 [package]
-name = "waybar_themes"
+name = "sigmaos-waybar-themes"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: waybar-themes"
-repository = "https://github.com/AaryanSinghChauhan09/waybar-themes"
+description = "Waybar theme engine: palette tokens to style.css + config.jsonc, SigmaOS persona themes"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-waybar-themes"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "waybar_themes_lib"
+name = "sigmaos_waybar_themes_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 

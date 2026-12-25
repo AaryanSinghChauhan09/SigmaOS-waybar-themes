@@ -1,6 +1,6 @@
 //! Integration tests for waybar-themes.
 
-use waybar_themes_lib::{Component, ComponentLifecycle};
+use sigmaos_waybar_themes_lib::{Component, ComponentLifecycle};
 
 #[test]
 fn component_initialises_and_runs() {
