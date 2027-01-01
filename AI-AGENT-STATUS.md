@@ -8,18 +8,18 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-waybar-themes
 - **Description:** Waybar theme engine: palette tokens to style.css + config.jsonc, SigmaOS persona themes
-- **Implementation:** Rust — 4 source file(s), ~1054 LOC
+- **Implementation:** Rust — 4 source file(s), ~1054 LOC + 1 shell script(s), ~54 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: scaffold waybar-themes component (2026-12-25)
-- **Working tree:** 10 uncommitted change(s)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
+- **Working tree:** clean
 
 ## Connection status
 
-- **Origin:** https://github.com/AaryanSinghChauhan09/waybar-themes.git
+- **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-waybar-themes.git
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
-- **Interconnect:** **MISSING** `tools-sigmaos.sh`
+- **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** waybar-themes, waybar-css-renderer, waybar-config
 - **Depends on:** —
 
