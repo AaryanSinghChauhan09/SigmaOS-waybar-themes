@@ -23,3 +23,16 @@ Single mechanism-only module over the fleet `ComponentLifecycle` scaffold; pure 
 ## 4. Honest limits & scope split
 
 Generation layer only — installation/waybar lifecycle belongs to desktop-session tooling. Distinct from `SigmaOS-theme-pack` (general Wallust-style engine, published); this owns waybar-specific selectors + config.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** install command, wallust palette import, per-module overrides, reload hook
+- **Test evidence:** 17 tests green; CLI e2e verified (demo all themes, css/config/vars render)
+- Declared next milestone: install command, wallust palette import, per-module overrides, reload hook
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
