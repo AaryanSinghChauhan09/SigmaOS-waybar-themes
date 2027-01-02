@@ -1,6 +1,7 @@
 ## SigmaOS-waybar-themes
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-waybar-themes — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-waybar-themes — Regression Matrix
 - [SIGMAOS-WAYBAR-THEMES_Wiki](SIGMAOS-WAYBAR-THEMES_Wiki.md) — SigmaOS-SigmaOS-waybar-themes Component Wiki
 - [WAYBAR-THEMES_Wiki](WAYBAR-THEMES_Wiki.md) — SigmaOS-waybar-themes Component Wiki
