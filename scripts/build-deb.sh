@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-waybar-themes"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_waybar_themes" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-waybar-themes" \
         "${STAGE}/usr/bin/sigmaos-waybar-themes"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-waybar-themes/copyright"
