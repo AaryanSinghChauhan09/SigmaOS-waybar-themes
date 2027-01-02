@@ -1,0 +1,1 @@
+**SigmaOS-waybar-themes** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-waybar-themes) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-waybar-themes/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
