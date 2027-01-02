@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! waybar-themes — waybar theme engine CLI.
 //!
 //! Commands:
